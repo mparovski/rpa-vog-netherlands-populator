@@ -1,0 +1,195 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="GetVOGList" mva:VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="981,1948" sap2010:WorkflowViewState.IdRef="GetVOGList_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=mscorlib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=mscorlib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>System.Activities.DynamicUpdate</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPathTeam.TwoStepAuthentication.Activities</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Data.Entity</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="GetVOGList" sap:VirtualizedContainerService.HintSize="991,1883" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Default="https://synergy.yource.cc/synergy/docs/Portal.aspx" Name="SynergyURL" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Use Browser Chrome: Exact Synergy Enterprise - HRBGJOB RPA" sap:VirtualizedContainerService.HintSize="943,1786" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="{x:Null}" InteractionMode="DebuggerApi" IsIncognito="True" OpenMode="IfNotOpen" OutUiElement="{x:Null}" ScopeGuid="362750a1-a1dd-44e5-8001-0b1899af8bea" Timeout="{x:Null}" UserDataFolderMode="{x:Null}" UserDataFolderPath="{x:Null}" Version="V1" WebDriverMode="{x:Null}">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Pupulate the Queue" sap:VirtualizedContainerService.HintSize="909,1569" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="sd:DataTable" Name="dt_ExtractedVOGRequests" />
+              <Variable x:TypeArguments="sd:DataTable" Name="dt_FilteredVOGRequests" />
+              <Variable x:TypeArguments="x:Boolean" Name="geenGegevens" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Delay DisplayName="Delay before clicking the template" Duration="00:00:03" sap:VirtualizedContainerService.HintSize="861,25" sap2010:WorkflowViewState.IdRef="Delay_1" />
+            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'VOGNetherlands'" sap:VirtualizedContainerService.HintSize="861,157" sap2010:WorkflowViewState.IdRef="NClick_1" InScope="{x:Null}" InUiElement="{x:Null}" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="362750a1-a1dd-44e5-8001-0b1899af8bea" Timeout="{x:Null}" Version="V1">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://synergy.yource.cc/synergy/docs/Home.aspx?id=18763" CvTextArea="424, 332, 105, 13" CvTextArgument="VOGNetherlands" CvType="Text" DesignTimeRectangle="426, 330, 102, 18" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'VOGNetherlands'" FullSelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl aaname='Categorie Omschrijving ' class='ListView' idx='2' tableRow='3' tag='TABLE' /&gt;&lt;webctrl tableRow='3' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl aaname='Categorie Omschrijving ' class='ListView' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='' aaname='VOGNetherlands' check:innerText='VOGNetherlands' /&gt;" Guid="9e2e5ca3-00a4-4dcd-b32e-fec7a541339a" InformativeScreenshot="316e66a38f155a55c5d0bba611abe0a8.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Exact Synergy Enterprise - HRBGJOB RPA' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CvTextArea="264, 332, 72, 14" CvTextArgument="(Standaard)" CvType="Text" DesignTimeRectangle="259, 322, 161, 34" ElementType="Text" FriendlyName="'(Standaard)'" FullSelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl aaname='Categorie Omschrijving ' class='ListView' idx='2' tableRow='3' tag='TABLE' /&gt;&lt;webctrl tableRow='3' tag='TD' /&gt;" FuzzySelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl aaname='Categorie Omschrijving ' class='ListView' tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' aaname='(Standaard)' check:innerText='(Standaard)' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAKUAAAAmCAYAAAClD1usAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPVSURBVHhe7Zkts6MwFIb3P0Wh4lCouqg61FVxUVU4FH+gCleFqovCoVA4VBUOFffuJHxze7ednbabmT3PDG3DR4DJwzkn9BcAVFVlvwjCC37ZD5KS8AmSkvAOkpLwDpKS8A6SkvAOkpLwDpKS8A6SkvAOkpLwDpKS8A6SkvAOkpLwDpKS8I7npDQlTmGMohuanU5w5AEYY2ABxyG+oNkf8y6aAqfiY2dDU5wwnK7HVYZQZb/fhXgxT0nZZBGibBShyRAxgXNjhrbp0TYtPjZUpQJT5X7t2ygVw3w6e+9hgnq3D/FanpCyQsKPuIxR0knxVfwoYZXEyG/7tS/kX0qJDpfjuk28g8dS1gn44Yx2at9yCBYvks50uEqOwKb0cXGDZxoU6ggeDOu4SFHNRpdQ4ozqqhC57QF4nKFeGd/XOWQ0lApcJNCXtZQGTaGWUoILpEvn6MsM8YGPZUYEWcx3gVsuoHSLQkbumocue9S5HK+FQyQal42Uw3E8oVj5Th5K2RXxt8jUFl8IWYCDylG2Yxp33JALsYuUHeqqRe92M6jTaDWoJRRjEFk9Rt4eWnGIqQOjIVkIpTvYw02noUK2uZ6urtAOncPUKSK+Sq9tjaobt3UFJFvqYitXGH4hWz0BRkuwUEG7Yww6rRDOwo7YSC1yvDMZ/O88lNIO3l5Kh2lR5gqHgCE8laNU96TcsUm/VkqJ69rr9fbyBHa8YB2U7z0kC7Y/hftbt9c2RLztfZcnhuMmBXQoYpLy0/y9lBO9huIcQ/C7I2VfI5eHOX27ZSPlTqKNlHfqx826Id0epvTtlqk/g5t9SxCO6dstWynniDyyrR9/WEdSvp2HUrpBiItNtNpicJXTwO2lHCKNSCuMWfROpHwg5e7c60jpftsadel86c/WwlyiaHuX+vfX9pOU8ZTfHd8jpblKMKVX+xCv5rGUXYF4JU7XVGhu00AbdFUGEUy12jCIspjqNCvCqm0a5F/h81LONeVwvOkqpGKJtC6Ky+lNgEGT21p37M+m/ihFPdayXZng8CBSzjWl69DeWwqxqym/i0u8msdSwkDLAFIPGnb6tEmX/CCRryYLfZW6OtPOpG3JZtuCTzPvBLrKIZ6Vcjf7DiKFq04RTdt7K+mYnrlAoivkYupvmVm7mXde43r6s5Tb2XeASF2h02iR0j4k8wNIvIsnpLTje4aIss/9a+Mp7VksfyIQb+M5Kd2rF43mv44QPZqy/kNtTbyKp6UkiE9BUhLeQVIS3kFSEt5BUhLeQVIS3kFSEt5BUhLeQVIS3kFSEt5BUhLeQVIS3vEb8szN8hcyVvUAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="True" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'Tonen'" sap:VirtualizedContainerService.HintSize="861,157" sap2010:WorkflowViewState.IdRef="NClick_2" InScope="{x:Null}" InUiElement="{x:Null}" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="362750a1-a1dd-44e5-8001-0b1899af8bea" Timeout="{x:Null}" Version="V1">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://synergy.yource.cc/synergy/docs/WflSearch.aspx?ChkHide=0&amp;ProcessExport=0&amp;Status=1&amp;ShowOvertimeItem=0&amp;SortBy=4&amp;RefCheck=0&amp;ListCount_Order=0&amp;SysClose=0&amp;Template=%7b494718b6-9f07-4b74-b760-0791581fee4b%7d&amp;BulkMerge=0&amp;ExportWebQuery=0&amp;SCAction=0&amp;ProcessMerge=0&amp;hidFreeFieldGUIDCheck=0&amp;hidType=0&amp;PrevAction=0&amp;MergeResult=0&amp;FreeFieldGUIDCheck=False&amp;Fav=1&amp;Listview1_Order=0&amp;Type=99&amp;Content=2&amp;CallerID=4" DesignTimeRectangle="155, 219, 72, 21" ElementType="Button" FriendlyName="'Tonen'" FullSelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl id='Search_btnSearch' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl id='Search_btnSearch' tag='BUTTON' type='button' aaname='ALT S - Tonen' check:text='Tonen' /&gt;" Guid="3960f81a-175a-41ac-8865-cb792c6bc3b2" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEwAAAAZCAYAAACb1MhvAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFhSURBVFhH7ZhNroIwEIDfoTzJ8xzehAN4ABPXeAOu4MrEEB4LfYnsyNs8N2Pnp6VWRRtUYjNfMgntlIF+GVj0C5QoVFgkTthve4Tp8gcm862GxHRZGS//Yohxwr5Nsqj+ZKQg6AObyMcJQ6PKJaEXFXYHFRbJi4W1sFpc/4FizIpW1n0O+N4+L+wwlveJknxUWCSjC1vn3meaH2RW5vMaMpubl7BqJIk0O5hdy9F8CVleSs6EV3coWM/nrcKawmxqsQPe64Hk2DyL7ETQOFibbWgAsKnN2hrWeG1FWkkydmsHMqKwfoHcYV1nnMlFQU4ewrVIinRY142B3IGMKOxyI48Ko2tzbxhUO11hz+wwj3SFBRJkYzbfKyyU4P+nUhaGkBjzLApPUL8wg0iy97q66QhLAxUWiQqLRIVFclMYnizqies5fOJayYhxwvbtkY6p0agGBzbR/taZvvIYKiwKgBNvryAv/Xzs1QAAAABJRU5ErkJggg==" InformativeScreenshot="29f27c8b77855a646a46a8fe2978c12e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Exact Synergy Enterprise - HRBGJOB RPA' /&gt;" SearchSteps="FuzzySelector, Image">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="166, 222, 50, 15" ElementType="Text" FriendlyName="'Tonen'" FullSelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl parentid='Search_btnSearch' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl parentid='Search_btnSearch' tag='SPAN' type='' aaname='  Tonen  ' check:text='Tonen' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADYAAAATCAYAAADbJP5YAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD3SURBVFhH7ZPRDYMgEIY7VNdyEwfoAC6AG7iCTyaNDz74om8u8BeOAxGNobGp0vIllwhH4D4Ob/hRklhs/LPYhLJ44v7YjqyaeN21eLNjWvKqMi5JTLMtVgvneYqBZ3ledMjt021RjpxUjD2yrRzNt8hFyzkZzr4hHBYbK3l40UPXNJCEyWvhuWAae2vzhgZA08m1HWr1bYSNDI/t2gAOiu2L6o7NN724BCViJRV6LyqeOzZ317uEAA6KrQ8MFaNv1RUvaO/zxT7ZMYfzxbxiuQCT3xXzi3X/oyuIKUhAHkzhiOyLSVhm8Qzt/FfF4iGJxUYSiwvgBbpGcPJdgtIAAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <ui:UiElementExists ContinueOnError="{x:Null}" DisplayName="Element Exists 'Geen gegevens'" Exists="[geenGegevens]" sap:VirtualizedContainerService.HintSize="861,107" sap2010:WorkflowViewState.IdRef="UiElementExists_1" Result="{x:Null}">
+              <ui:UiElementExists.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="43c42aae-2db4-4025-a0c0-e3f5a79a62c9" InformativeScreenshot="71647668b6114534612dbc3a4d143060" Selector="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl parentid='ErrorMsg' tag='TABLE' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:UiElementExists.Target>
+            </ui:UiElementExists>
+            <If Condition="[geenGegevens]" DisplayName="If there is VOG Requests in Synergy" sap:VirtualizedContainerService.HintSize="861,897" sap2010:WorkflowViewState.IdRef="If_1">
+              <If.Then>
+                <ui:LogMessage DisplayName="There is no VOG Requests in Synergy" sap:VirtualizedContainerService.HintSize="334,92" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;There is no VOG Requests in Synergy&quot;]" />
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="if there is VOG Requests in Synergy" sap:VirtualizedContainerService.HintSize="482,737" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dt_ExtractedVOGRequests]" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenPages="{x:Null}" DisplayName="Extract Table Data - Get VOG Requests" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Omschrijving' ReferenceIdx='0' Name='Omschrijving'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Omschrijving Url' ReferenceIdx='1' Name='Omschrijving Url'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Voorletters+achternaam' ReferenceIdx='2' Name='Voorletters+achternaam'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='E-mailadres privé' ReferenceIdx='3' Name='E-mailadres privé'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Doel' ReferenceIdx='4' Name='Doel'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Functienaam' ReferenceIdx='5' Name='Functienaam'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Categorie' ReferenceIdx='6' Name='Categorie'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Screeningsopties Aanvrager' ReferenceIdx='7' Name='Screeningsopties Aanvrager'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Aangemaakt' ReferenceIdx='8' Name='Aangemaakt'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Aangemaakt Url' ReferenceIdx='9' Name='Aangemaakt Url' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Omschrijving' attr='fulltext' name2='Omschrijving Url' attr2='href' /&gt;&lt;column name='Voorletters+achternaam' attr='fulltext' /&gt;&lt;column name='E-mailadres privé' attr='fulltext' /&gt;&lt;column name='Doel' attr='fulltext' /&gt;&lt;column name='Functienaam' attr='fulltext' /&gt;&lt;column name='Categorie' attr='fulltext' /&gt;&lt;column name='Screeningsopties Aanvrager' attr='fulltext' /&gt;&lt;column name='Aangemaakt' attr='fulltext' name2='Aangemaakt Url' attr2='href' /&gt;&lt;/extract-table&gt;" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NExtractData_2" InScope="{x:Null}" InUiElement="{x:Null}" LimitExtractionTo="None" MaximumResults="0" OutUiElement="{x:Null}" ScopeIdentifier="362750a1-a1dd-44e5-8001-0b1899af8bea" Timeout="{x:Null}" Version="V1">
+                    <uix:NExtractData.Target>
+                      <uix:TargetAnchorable DesignTimeRectangle="58, 352, 1870, 368" DesignTimeScaleFactor="1" FriendlyName="'OmschrijvingVoorletters…'" FullSelectorArgument="&lt;webctrl id='Products' tag='IFRAME' /&gt;&lt;webctrl id='MainWindow' tag='IFRAME' /&gt;&lt;webctrl class='ListView' parentid='Form1' tag='TABLE' /&gt;" Guid="ece54c31-7af9-4db0-8625-5ab8140b621c" InformativeScreenshot="9dc1a42175021d1afe682f2b2d5652ff.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Exact Synergy Enterprise - HRBGJOB RPA' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                    </uix:NExtractData.Target>
+                  </uix:NExtractData>
+                  <ui:FilterDataTable DataTable="[dt_ExtractedVOGRequests]" DisplayName="Filter Data Table with VOG Requests" FilterRowsMode="Remove" sap:VirtualizedContainerService.HintSize="434,161" sap2010:WorkflowViewState.IdRef="FilterDataTable_1" OutputDataTable="[dt_FilteredVOGRequests]" SelectColumnsMode="Keep">
+                    <ui:FilterDataTable.Filters>
+                      <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                        <ui:FilterOperationArgument BooleanOperator="And" Operator="EQ">
+                          <ui:FilterOperationArgument.Column>
+                            <InArgument x:TypeArguments="x:String">["Omschrijving"]</InArgument>
+                          </ui:FilterOperationArgument.Column>
+                          <ui:FilterOperationArgument.Operand>
+                            <InArgument x:TypeArguments="x:String">[""]</InArgument>
+                          </ui:FilterOperationArgument.Operand>
+                        </ui:FilterOperationArgument>
+                      </scg:List>
+                    </ui:FilterDataTable.Filters>
+                    <ui:FilterDataTable.SelectColumns>
+                      <scg:List x:TypeArguments="InArgument" Capacity="4">
+                        <x:Null />
+                      </scg:List>
+                    </ui:FilterDataTable.SelectColumns>
+                  </ui:FilterDataTable>
+                  <ui:BulkAddQueueItems ContinueOnError="{x:Null}" DisplayName="Bulk Add Queue Items - &quot;VOG Request&quot;" FolderPath="{x:Null}" sap:VirtualizedContainerService.HintSize="434,133" sap2010:WorkflowViewState.IdRef="BulkAddQueueItems_1" QueueItemsDataTable="[dt_FilteredVOGRequests]" QueueName="VOG Netherlands" Result="{x:Null}" TimeoutMS="{x:Null}" />
+                  <ui:LogMessage DisplayName="Creating queue items" sap:VirtualizedContainerService.HintSize="434,92" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Bulk Add Queue Irems has been completed&quot;]" />
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1936, 880" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAbxSURBVFhHpZZtTFvnFcf9pWuypg3tmjVrGmLeEoMBG2PaJBDb2CkvyQJpvlXtFqRpmrSXT5s67a3pl0nTptXkhdAklEsCbZdG3VsrVe3AhhBCs3ZDi5ZAo21OA5hAOztNmrXhXj9n//M8j415SUe7I/30P+fh+vzPufcasC03YgF3zkzQ0zITrDLAyPshb3ImVEXTQS/NBDn3RmeClcZ0qHIvX6s/9v/HVIPbfjVU1com2kxcra2k6VovqBQM14sIVBpTAbddt/nsoTb2htlUGgWUWcYQ9dWAR0wFOPcgV8r1VMCj8AOfZ59uufzgyWES00a6sUfm8ww0cTZiuPZViLi/Qp1xrohNbV7m3ZiurXChUSzbIIO/QjDKUBlpE4r73BmdhE5ucys4V/X/HoI3h1EsvYFSjTaa9Kmm8W3aSDXPMJGmxkWTNS4BBaoer3ZhCMfSQ/Azh1FMGWU1z5ipxnIA1hq3kDUbaENlJHMxLmul49XljFDqii35LZnwucMZE4XI3khvo41Uzg1lzc1l7aIrOGO0KV3ZupAycWVLWVjbqnC/tNve/h3/nAmboqk2I7mNNpn57jfoxss9ZMYnKR3i5rskZl4la2QXWecqGcGaYn3LQ5JzHpx5BM5kTcNZ70PlS3uMbUYzjYUq1Fb6dknFxDKvr6YbJ3u0JVE8Kah/bBaYdGkqpU8xzNSLZL3jJ/OtChgxbgzhxjDQYbeqoajVXXAbu3M8LzxGzL4fBjO3io1Z39tSRuN1W+nWpTFp8JeYSd8yPqKqZ65R1T4N8qbwdYqOzsprxM0xst6ugZmLDZUOc85aDi3HEOVJGsG74H5hd4u7ZzdVANb+Jq80ZfCsBOv133TLxkein5AXhhmezso1R3ENh4h3K7PhMk1pljJOMXumpMXm7m42ALm6m4S7p1k8+Ys6ury5lN7b7BTMxGP1siFvV/l0UuLROse1eefv4C5xpC7sFdZZJ5lnS8hagtRwiWFzdTdHXScwwIkmTTO9useLIZwUe8RJN177nWy289kPqeJnyTlglNF0rutvdt6QnxFTJ4R5thhm2TgwlINS0NRQ8Yit/HhTsvz4LkpT1rWLth9spL/7yij2cIm4dWmUxuIWudF8MYnbkKTJJF7MTyZguBGGmiEJMSZInS1K2MqMr8JUImSu659/u5piVcWCN4lcnCXXTxNLA7P5dYLKoRH9QlpDRWSeKSSLQW4NaZV1gbCVdu6kUpiWGjuF1C6lj7Q30vkap2zSd/EWlaHpQtgoW7PP+zA0h3WmAEb5wjoDhgowTD7O5uABks7OHUKxk6BAqvjeUz5hxidoMpGi0p/8+zMxiscmProAkzwyB/Ogdgxhl7XKN3CdsJU8v+OvJR2NpNhBqGXuZH2+UQz2n5SbtHRcJycaO38MWD+Ful9dk59JTZ+CGRvlCnMwlyzJBrBecG4Oro/aHB0NRvGxRpqjQQ7gONYgOP/6a0/JZn/+1yyVwLwYKP1A5nP13HkvHhmH9fYWMk+vBw/B9CHBqnOyWE+vM2yOow0tIGPIyPpovQCsdPy8+ioe6rtJjh99QA6YSF0Izg/1/kdee228E4brYLYO2z6I/EGYK6y0Dqzba7MbgZziI/XJTUfqKRsH69E6wXi79ojR9/8hG//pwi0K/jJJm2CYzdeOfUjn/qlevInEu5QYLCFz4CuatTBdK9JqnX5A5hTNUX+WNz1X37rpuTraqJH5kTqRroHwGntE1/nfSgOOi5OWHIaZwEuaDr6m849bsN1aGD+QwWLt/7JUa2CNsPrXGNKcw9HeYN/Y/igxRVrTeRaisH27CPQ8Sa+MvkEX9R3hGL9+lYy/vUJP/P4H5O/wwWiNYkBr//0ytwbuFzIH2H7+f0ZFbaHWosPbKU1hG+ujxKaFhyWkNCT4ZxldwKk/FMHkS8pU6n3YVipZyFlTA/ct/k/ZHg7kFBwOxQraVOOCQyEqBKx8JpXP2ubX2Tze9TDM7hVm9F4YAlaAM605wormxLTl4sAQ9oK2YCzdMP9gkApA/qGgkHCu66XOL7+JZxxdjQHuAathuBqGUNSa2KJbvzB4iPwDtTHZ9EAt5R2sFQznafJY8XNWmR8I0ve7y8mM3I1N71EKrOgqmK4SnM9G7ob5ik83TwcPkbe/NgbIfiAg8vYHpMochvb9Kk9T076VLr+B5xxZxabQu+ZhRe6Kfbxc8+zAIM/YW2F+W/wYxi86Xs4ns28ljL4oMSMrBNdmBPStDGe+758n+G7khv3GhrCfNrT6Re6zPsF5btgn6+q2zTBZobmTzF4QuTNp9q5s/fj1z7H17QKD5Kz/9bYWDNCFAaLQJKCTp/A7PXJHItX7hZFU7wpjtu+OluVvbLP9F5lmWAkTeM7rAAAAAElFTkSuQmCC" InformativeScreenshot="d9eb9023847ae3bc5b17729c84b138d2.png" Selector="&lt;html app='chrome.exe' title='Exact Synergy Enterprise - HRBGJOB RPA'/&gt;" Title="Exact Synergy Enterprise - HRBGJOB RPA" Url="[SynergyURL]" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

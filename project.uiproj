@@ -1,0 +1,6 @@
+{
+  "Name": "Vog Netherlands Populator",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework for Vog Request Dispatcher",
+  "MainFile": "Main.xaml"
+}

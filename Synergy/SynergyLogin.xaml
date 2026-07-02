@@ -1,0 +1,179 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="SynergyLogin" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=mscorlib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=mscorlib" xmlns:ss="clr-namespace:System.Security;assembly=mscorlib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uta="clr-namespace:UiPathTeam.TwoStepAuthentication.Activities;assembly=UiPathTeam.TwoStepAuthentication.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+  </x:Members>
+  <mva:VisualBasic.Settings>
+    <x:Null />
+  </mva:VisualBasic.Settings>
+  <sap:VirtualizedContainerService.HintSize>1179,2179</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>SynergyLogin_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPathTeam.TwoStepAuthentication.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.Contracts</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>System.Activities.DynamicUpdate</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.ComponentModel</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>UiPathTeam.TwoStepAuthentication.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="SynergyLogin" sap:VirtualizedContainerService.HintSize="498,2114" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="username" />
+      <Variable x:TypeArguments="ss:SecureString" Name="password" />
+      <Variable x:TypeArguments="x:String" Default="7bnlhjb7flhv6rh2" Name="MFASecretKey" />
+      <Variable x:TypeArguments="x:String" Name="MFACode" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:GetRobotCredential AssetName="[in_Config(&quot;SynergyLogin&quot;).ToString]" DisplayName="Get Credential for Synergy" FolderPath="{x:Null}" sap:VirtualizedContainerService.HintSize="450,181" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[password]" TimeoutMS="{x:Null}" Username="[username]" />
+    <uta:GetGoogleToken ContinueOnError="{x:Null}" DisplayName="GetGoogleToken - MFA" sap:VirtualizedContainerService.HintSize="450,85" sap2010:WorkflowViewState.IdRef="GetGoogleToken_1" SecretKey="[MFASecretKey]" Token="[MFACode]" />
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Use Browser Chrome: Aanmelden bij uw account" sap:VirtualizedContainerService.HintSize="450,1687" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="{x:Null}" InteractionMode="DebuggerApi" IsIncognito="True" OpenMode="{x:Null}" OutUiElement="{x:Null}" ScopeGuid="b3825b32-af11-4ba6-9d56-92d62c1ed160" Timeout="{x:Null}" UserDataFolderMode="{x:Null}" UserDataFolderPath="{x:Null}" Version="V1" WebDriverMode="{x:Null}">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Type the username and the password" sap:VirtualizedContainerService.HintSize="416,1470" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:LogMessage DisplayName="Log Message - Logging in to Synergy" sap:VirtualizedContainerService.HintSize="368,92" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Logging into Synergy.&quot;]" />
+            <Delay DisplayName="Delay before typing the email" Duration="00:00:03" sap:VirtualizedContainerService.HintSize="368,25" sap2010:WorkflowViewState.IdRef="Delay_1" />
+            <uix:NTypeInto ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickBeforeMode="Single" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DeselectAfter="{x:Null}" DisplayName="Type Into 'Aanmelden'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="368,217" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="b3825b32-af11-4ba6-9d56-92d62c1ed160" SecureText="{x:Null}" Text="[username + &quot;[k(Enter)]&quot;]" Timeout="{x:Null}" Version="V1">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="https://login.microsoftonline.com/f025ddb2-dafc-4cad-94de-ac585d24c108/oauth2/authorize?client_id=207f41d3-7436-4e09-9076-56ed83890c20&amp;redirect_uri=https://synergy.yource.cc/synergy/docs/SysFederatedLogin.aspx&amp;response_type=code&amp;response_mode=query&amp;state=f5e958e5-d6a6-4ba8-bb7e-7d5a8480dcb2&amp;sso_reload=true" DesignTimeRectangle="794, 382, 348, 36" ElementType="InputBox" FriendlyName="'INPUT i0116'" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='email' aaname='' /&gt;" Guid="8ad1fd34-1c7f-4801-9345-d89cd00daadd" ImageBase64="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" InformativeScreenshot="1a71d3eaa4ac918fd3e73858a64a1fed.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Aanmelden bij uw account' /&gt;" SearchSteps="FuzzySelector, Image">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="792, 342, 352, 28" ElementType="Text" FriendlyName="'Aanmelden'" FullSelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' type='' aaname='Aanmelden' check:text='Aanmelden' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <Delay DisplayName="Delay before typing the password" Duration="00:00:03" sap:VirtualizedContainerService.HintSize="368,25" sap2010:WorkflowViewState.IdRef="Delay_2" />
+            <uix:NTypeInto ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickBeforeMode="Single" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DeselectAfter="{x:Null}" DisplayName="Type Into 'Wachtwoord' - Type password" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="368,217" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="HardwareEvents" IsPassword="True" OutUiElement="{x:Null}" ScopeIdentifier="b3825b32-af11-4ba6-9d56-92d62c1ed160" SecureText="[password]" Text="{x:Null}" Timeout="{x:Null}" Version="V1">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="https://login.microsoftonline.com/f025ddb2-dafc-4cad-94de-ac585d24c108/oauth2/authorize?client_id=207f41d3-7436-4e09-9076-56ed83890c20&amp;redirect_uri=https://synergy.yource.cc/synergy/docs/SysFederatedLogin.aspx&amp;response_type=code&amp;response_mode=query&amp;state=f5e958e5-d6a6-4ba8-bb7e-7d5a8480dcb2&amp;sso_reload=true" DesignTimeRectangle="794, 434, 348, 36" ElementType="InputBoxPassword" FriendlyName="'INPUT i0118'" FullSelectorArgument="&lt;webctrl tag='INPUT' type='password' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='password' aaname='' /&gt;" Guid="41d717fb-2e56-4198-aa57-7d4709d3a255" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAWAAAAAoCAYAAADAHSD5AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANRSURBVHhe7dqxbhpBFIVhv4ffjzyIX8CuaSkpXaS2K3cuLCoqKh6Ays1Gx+HA2WEWcBRxFeX/pBW7d2fu7KY4GkPuBgBACQIYAIoQwABQhAAGgCIEMAAUIYABoAgBDABFCGAAKEIAA0CRQwDf39/vzwAAt0AAA0ARAhgAihDAAFCEAAaAIqMAfn5+3l8dqbZYLIbPz8995TfVe+OvpX7q+/b2tq/8+9brdfffCgB6RgH89PQ07Ha7feUYkg8PD8N2u91Xj3UFzp+6JoD/xjq3RAAD+I5RAD8+Po6CVueq6cgQdD3HfhcBDOB/NwrgNhB17q8a8uuGNmh0bzabfR3tblnUx/d1aH4GcM73+uqhXq7r/OPjY5jP56Nduubms2hejtGndvbu0+7ypV0r+/k5X15evj7z/fQe2ff9/X00FwDOGQWww9B0rlovcD1OYfb6+vp1LhqfY3Wdoafw2mw2h2BTeKm/6DMDzmN8f+o6++ezOlg9XtrnadeUDHWv0Y5p56mf+noeAFwyCmCFisNJh3aSCpg8dyBlqCWN8Q4057XcJwPfNYVkXudaGf7qq/taw2N0z/NzrGXPdj3rvW/2mZqnnqrrPgBcMgpgBY8CWEGSYeLAUS0D1lTTbjD/HNd9jc/dZuqFWFvLdS2fS+PyUG25XI6C072SQzrfN+W6vT5T8/LZAOCSUQCLw0lH7vp83YaM6vmneAb0uUDqBVtb83UGnfqqv77GcNh6HdW8dm+uZQB7p5tybu85p+ade18AaJ0EsIJG4aIjw0vn2vVlGPVCLgNY51P/W6IXbG2t1981/eClINW11sqa6TyvJXu261kGbG/M1Dxdq677AHDJSQArdLSjbX90UigpgNt6hpyDKb920L0MJc3NH+HOBVtvjOhaX3VkuOo8f9ATv0vW2pDUvWveqfcM+Z5eK3sDwDknAezA6QWJQilDRxzMCj8FkHah3gGbw9FjFFa9YOvVFJA5T6aCtX028Viv33svr+HD4Su9ZzLVsu9qter2B4CekwAGANwGAQwARQhgAChCAANAkUMAAwBuiwAGgCIEMAAUIYABoAgBDABFCGAAKEIAA0ARAhgAihwC+O7HTw4ODg6OGxzGDhgAihDAAFBiGH4B4GMIwOyKZakAAAAASUVORK5CYII=" InformativeScreenshot="c699c70765dc1a2ebabe959663d51c9c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Aanmelden bij uw account' /&gt;" SearchSteps="FuzzySelector, Image">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="792, 394, 352, 28" ElementType="Text" FriendlyName="'Wachtwoord invoeren'" FullSelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' type='' aaname='Wachtwoord invoeren' check:text='Wachtwoord invoeren' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Click enter after typing password" sap:VirtualizedContainerService.HintSize="368,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" Shortcuts="[d(hk)][k(enter)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V1" />
+            <uix:NTypeInto ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickBeforeMode="Single" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DeselectAfter="{x:Null}" DisplayName="Type MFA CODE" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="368,217" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="b3825b32-af11-4ba6-9d56-92d62c1ed160" SecureText="{x:Null}" Text="[MFACode + &quot;[k(Enter)]&quot;]" Timeout="{x:Null}" Version="V1">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="https://login.microsoftonline.com/f025ddb2-dafc-4cad-94de-ac585d24c108/login" DesignTimeRectangle="792, 462, 352, 36" ElementType="InputBox" FriendlyName="'INPUT idTxtBx_SAOTCC_OTC'" FullSelectorArgument="&lt;webctrl tag='INPUT' type='tel' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='tel' aaname='' /&gt;" Guid="4e3ce2e0-9c76-4492-8c38-8f8a98ab97aa" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAWQAAAAoCAYAAADJ9oCDAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHwSURBVHhe7dq/jSIxFMDh7YP+uEJoAGJSSiC4mIyMAiiAAohI5vROGNleH7va+8M7zfdJ1jJ4GLKfnry8TQCkIMgASQgyQBKCDJCEIAMkIcgASQgyQBKCDJCEIAMk8QjyYrG4vwLgFQQZIAlBBkhCkAGSEGSAJIZBPp/P03K5bFa89zv2+/10PB7vVwD03gU5wrnZbKbr9frzOlwul+l0Ot2vvkaQAZ5rghzB3O120+12u7/75wgywHNNkGMy/szRREzMq9XqcZwxingEuOzH61GQ63v6qRxgbpogb7fbD6MYwY4YR5SLCGsd5f66nEnXQS6RLv7mdA7wP2iC/FEQYy/u6SfdiHjEPCIda71eN8EOEd/yudjr418/A2CO3h1ZPJuQY290rFFCHe/HGj2nDnKZmEerfzbAXDRBHk22tV9NsX2QR5N2H2RnxgCtJsj9uW7vq0cW/edG9wDMXRPkciTRT7gRzvI75JhuR//UKyEv8a3DHiGO44g65LFff0/8PRwOzfcCzEkT5CJiWZ/r9scLEeV6v45vKFEu+xHiuKcOcn9PrHguwFwNgwzAvyfIAEkIMkASggyQxCPIALyWIAMkIcgASQgyQBKCDJCEIAMkIcgASQgyQBKPIL99+25ZlmW9YBUmZIAkBBkghWn6AdlxVYrPzjqaAAAAAElFTkSuQmCC" InformativeScreenshot="48c91df3aaa6a9ae87624ecbeaf85baa.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Aanmelden bij uw account' /&gt;" SearchSteps="FuzzySelector, Image">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="792, 366, 352, 28" ElementType="Text" FriendlyName="'Code invoeren'" FullSelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' type='' aaname='Code invoeren' check:text='Code invoeren' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAWQAAAAgCAYAAAAlpQLuAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAeeSURBVHhe7Zzbq05NHMff/8O9G6XcuCIXIskhCXGhUHZcoBAulFM5pChSKOUQFyJyCEk5S5JDIiQkSSLklMPoM+/zW+/vmWc961nP3p5tvXw/Ndl71ppZs2bMZ82ambX/CUIIISqBhCyEEBVBQhZCiIogIQshREWQkIUQoiJIyEIIUREkZCGEqAgSshBCVIT/hZA3bNgQ+vTpE4YNGxYePnxYi/21PHr0KIwdOzYMHDgwXLp0qRYrhBC9R6GQP3z4EE6fPh3mzZsXBg8eHKVI4OdZs2aFU6dOhW/fvtXO7hy9IeQDBw5k98f1hBCit8kV8vfv36OIvYTzwqJFi8KnT59qqTpHbwj58ePHYerUqWHo0KHhypUrtVghhOg9GoT89evXsGPHjtC3b99MvKNGjQrr16+Pkr548WLYu3dvWLlyZQx/ipCFEOJ30yDkEydOZDJmhIyEGTH/TiRkIcTfQJ2QX7x4ESZNmhTlV6XFLQlZCPE3UCfkY8eORfERtm7dGn78+FE7Uh4WAg8dOhS6urpCv379Yl6MtJcuXRru3LnTNE/S7dy5M4wfPz57IKxduza8evWqpZA5Z9OmTWH48OFZ2vnz5xdeL+Xq1asxLYEFPuP169dhypQpMZ45c8p54cKFMH369Pgm4ctpnD9/PnvL2LVrVy22HuI5PmDAgHD9+vVa7L/z99euXYv1ZXP41CP1efz48fD58+famY2UrQemmbgXzuHeXr58GduM+XOu5cuTtouVhTpI35z8wij1aeWx+5g4cWI4d+7cb3/jEqKqZEL+8uVLWLZsWew4gwYNip24Xdg6Nnny5KxTpgFJbdmyJc5TexACnTwvzbRp0+IuD37OEzLyIj5NR0AeiKaMlMsIeeHChWH37t118+sWZsyYkUn5zZs38Xfi58yZE96/fx/jDX4nnuPcG9ID/l2zZk1dvmmgnqivlHbqwQuZNyJ74FmgLqCoPfPa0gv5yJEjse18GgLpKIsQopFMyG/fvg0zZ86MnYZO6kd8ZUAS1gERAJ31+fPnUWiXL1+OOxisQzJPbTDiW758edZheSggAkvnhZAKmfNYcOTY7Nmz404JpMPUC/LMS9OMMkLu379/HH2y3Y/6uX//fiZeAm8YQBl4wyBuyJAh4d69ezHe4GHHQ8+nQWybN2/O8po7d248j+tznytWrMgeBNSXHym3Ww9eyOTJCJZ78nLl/uzeaIMbN27Eke27d+/iAi/xjO5pI8MLmWPWluS1b9+++P+CY+TLQ0sIUU8mZC8e/uX3dmDnBWnp4AcPHmwYlSLnCRMmxHMQPw8AQFZIi/hUNODTeamw/3ndunUxnuOc53ny5EkmqWbTBp4yQkYyvKp7bt++ncl19erV2b7smzdvxvPT/MCmKygf5QRfD0uWLMlGzQaytNEz+ZI/dKcevJAJe/bsaWgva0/KlL4t+TcAf89eyDwI/D1Q/lWrVsVj3X0DE+JP55cImQ6OREjbbPTjR43MVT548CDGHz58OMYhGT93aZDORmReyFzDRt0cT4Xy8ePHsGDBgnicslHGIsoI2T9IDH8cydl1kJFNtfh4P12BSE1mreoBiDfJ79+/P8Z1px4IJmTfFgbHrT1JSx4e3yZc29rbC/nkyZMxzuOP27SIEOI/MiH7jlv2Nd9oJqWUvA5ZZgdF3jn8y++WX1EoKpNRRsh5+RQdt1GmL7eNhHmT8FIqUw/+njk/jWsVrHwEfiaOsnMPHn9PrYJP30q4ErIQxWRCZtSzcePGrMN4KbWilbSMv03IfrrA5opN0umbhIQshMiEDP6VGJGwaFUGP7ouWrDZtm1bPGfEiBFxscfHNZtX9Ls/vKxYKLI90yanntAJITMfzvY1jnEP1ItNYyBmD1MQxBdNWfh5aaY4oDv10ErIvj3z7rkZErIQPaNOyOmOB1bXb9261TAvCYiADmad1cTKqzijwTSNX5zzW738nl1G6H6lH3go2AjQC9nLLm8xq106IWQ4e/ZsPDZmzJi4k4HpCn8fhpct8k7z8Yt65GE7N7pTD+RdJGTazu8SKbsAJyEL0TPqhAx++xoBWfIRBCv0/B0LPk5YvHhx/OjAC+jp06fxz1eShmPbt2+PcqCz+21vHPOdkVGj7UHmWmz9Ih3C57NtRupsN+N4KjLyNYmRP7+z6MZCGdelvEis2Yjd0ykh+68f+UiDfxFoupskfRhSx822vbGl0BYDod16aCVk8FMhI0eOjG3BeeRJ3ozi+SDG3nRAQhaiZzQIGei4tspeFFIBMZo2KecFZJw3ekYg9jVXGhA0HZ+fUyEzakz/EFIamgknpVNCTufmKStvBXmUqXfEmrclrp16KCNkyk1b0WZpXhbS9pCQhegZuUIGPgK4e/dulOHo0aOzjoQ4+VvIfG3FRwIpdG7kwGeyJgjSI6Vnz57VzmqEETav6iYA0h89ejSOHIsWvBAHI0n/qTHXHTduXCw7Ux7pAyCPTgkZ/Nw8o2VGzc3gfs+cORPfGqwuuC/mdPkar9lnx+3UQxkhG7QL6e1zbALtyXXS8kjIQvSMpkIWQgjRu0jIQghRESRkIYSoCBKyEEJUBAlZCCEqgoQshBCVIISfDr5DFH5ith4AAAAASUVORK5CYII=" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="368,52" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,273" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Enter after typing MFA code" sap:VirtualizedContainerService.HintSize="368,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" Shortcuts="[d(hk)][k(enter)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V1" />
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <ui:LogMessage DisplayName="Log Message - Logged in to Synergy" sap:VirtualizedContainerService.HintSize="368,92" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Logged into Synergy.&quot;]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1936, 880" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="ba7aca731d261d616d3e9a061e81e403.png" Selector="&lt;html app='chrome.exe' url='https://synergy.yource.cc/synergy/docs/Portal.aspx' /&gt;" Url="https://synergy.yource.cc/synergy/docs/Portal.aspx" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
